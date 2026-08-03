@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ChatX">
+  <defs>
+    <linearGradient id="chatx-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2233" />
+      <stop offset="1" stop-color="#090c14" />
+    </linearGradient>
+    <!-- Rim light: drawn under the chrome so the mark has a lit bottom-right edge. -->
+    <linearGradient id="chatx-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" />
+      <stop offset="0.55" stop-color="#3b82f6" />
+      <stop offset="1" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="chatx-chrome" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.42" stop-color="#eceef4" />
+      <stop offset="0.68" stop-color="#b3bacb" />
+      <stop offset="1" stop-color="#8b93a8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="32" height="32" rx="8" fill="url(#chatx-tile)" />
+
+  <!-- The bubble tail, then the C, in rim colour first and chrome on top. Both
+       shapes are drawn twice rather than filtered so the edge light survives at 16px. -->
+  <g fill="none" stroke="url(#chatx-rim)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21.2 7.2 A9.3 9.3 0 1 0 21.2 22.8" stroke-width="6.6" />
+    <path d="M6.0 21.5 L11.4 26.0 L4.8 28.3 Z" stroke-width="2.6" fill="url(#chatx-rim)" />
+  </g>
+  <g fill="none" stroke="url(#chatx-chrome)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21.2 7.6 A9 9 0 1 0 21.2 22.4" stroke-width="5.2" />
+    <path d="M6.7 21.5 L11.2 25.2 L5.3 27.7 Z" stroke-width="2" fill="url(#chatx-chrome)" />
+  </g>
+
+  <!-- Two dots in the bubble's mouth: the "chat" half of the mark. -->
+  <circle cx="13.6" cy="15" r="1.95" fill="#f2f4f8" />
+  <circle cx="19.4" cy="15" r="1.95" fill="#f2f4f8" />
+</svg>
